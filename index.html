@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>investigación 003 - parallax collage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Controles de interfaz -->
+    <div class="ui-controls">
+        <button id="infoButton" class="ui-button">[ info ]</button>
+        <button id="resetButton" class="ui-button">[ reset ]</button>
+    </div>
+
+    <!-- Panel de información -->
+    <div id="infoPanel" class="info-panel hidden">
+        <button id="closeInfo" class="close-button">[ cerrar ]</button>
+        <div class="info-content">
+            <h1>investigación 003</h1>
+            <h2>parallax collage interactivo</h2>
+            <p>
+                un experimento de arte digital inspirado en "indirect flights" de joe hamilton. 
+                este collage multicapa responde al movimiento del cursor, creando una sensación 
+                de profundidad 3d mediante el efecto parallax.
+            </p>
+            <p>
+                las capas se mueven a diferentes velocidades: las más cercanas se desplazan más 
+                rápido que las lejanas, simulando la perspectiva natural del ojo humano.
+            </p>
+            <p>
+                <strong>instrucciones:</strong> mueve el cursor por la pantalla para explorar 
+                el paisaje. usa el botón "reset" para volver a la posición inicial.
+            </p>
+            <p class="credits">
+                hecho con html, css y javascript vanilla<br>
+                by meowrhino.studio
+            </p>
+        </div>
+    </div>
+
+    <!-- Contenedor principal del parallax -->
+    <div id="parallaxContainer" class="parallax-container">
+        <!-- Capa 1 - Fondo más lejano -->
+        <div class="parallax-layer" data-depth="0.1">
+            <img src="https://placehold.co/2000x1500/d4d4d4/999999?text=capa+fondo" alt="capa 1">
+        </div>
+
+        <!-- Capa 2 - Textura arquitectónica -->
+        <div class="parallax-layer" data-depth="0.2">
+            <img src="https://placehold.co/1800x1200/c8c8c8/888888?text=arquitectura" alt="capa 2">
+        </div>
+
+        <!-- Capa 3 - Vista aérea -->
+        <div class="parallax-layer" data-depth="0.3">
+            <img src="https://placehold.co/1600x1400/bcbcbc/777777?text=vista+aerea" alt="capa 3">
+        </div>
+
+        <!-- Capa 4 - Textura orgánica -->
+        <div class="parallax-layer" data-depth="0.4">
+            <img src="https://placehold.co/1400x1300/b0b0b0/666666?text=textura" alt="capa 4">
+        </div>
+
+        <!-- Capa 5 - Elemento central -->
+        <div class="parallax-layer" data-depth="0.5">
+            <img src="https://placehold.co/1200x1200/f5f5f5/cccccc?text=elemento+central" alt="capa 5">
+        </div>
+
+        <!-- Capa 6 - Fragmento arquitectónico -->
+        <div class="parallax-layer" data-depth="0.6">
+            <img src="https://placehold.co/1000x1100/a4a4a4/555555?text=fragmento" alt="capa 6">
+        </div>
+
+        <!-- Capa 7 - Textura industrial -->
+        <div class="parallax-layer" data-depth="0.7">
+            <img src="https://placehold.co/900x1000/989898/444444?text=industrial" alt="capa 7">
+        </div>
+
+        <!-- Capa 8 - Forma abstracta -->
+        <div class="parallax-layer" data-depth="0.8">
+            <img src="https://placehold.co/800x900/e8e8e8/aaaaaa?text=abstracto" alt="capa 8">
+        </div>
+
+        <!-- Capa 9 - Detalle cercano -->
+        <div class="parallax-layer" data-depth="0.9">
+            <img src="https://placehold.co/700x800/8c8c8c/333333?text=detalle" alt="capa 9">
+        </div>
+
+        <!-- Capa 10 - Primer plano -->
+        <div class="parallax-layer" data-depth="1.0">
+            <img src="https://placehold.co/600x700/808080/222222?text=primer+plano" alt="capa 10">
+        </div>
+    </div>
+
+    <!-- Título y créditos en la parte inferior -->
+    <div class="bottom-info">
+        <span class="title">investigación 003 (2026)</span>
+        <span class="separator">|</span>
+        <span class="author">meowrhino.studio</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
